@@ -1,0 +1,15 @@
+C:\Users\memes\OneDrive\Documents\GitHub\my-new-repo\Module04_P1_Exceptions\bin\Debug\net9.0\Module04_P1_Exceptions.exe
+C:\Users\memes\OneDrive\Documents\GitHub\my-new-repo\Module04_P1_Exceptions\bin\Debug\net9.0\Module04_P1_Exceptions.deps.json
+C:\Users\memes\OneDrive\Documents\GitHub\my-new-repo\Module04_P1_Exceptions\bin\Debug\net9.0\Module04_P1_Exceptions.runtimeconfig.json
+C:\Users\memes\OneDrive\Documents\GitHub\my-new-repo\Module04_P1_Exceptions\bin\Debug\net9.0\Module04_P1_Exceptions.dll
+C:\Users\memes\OneDrive\Documents\GitHub\my-new-repo\Module04_P1_Exceptions\bin\Debug\net9.0\Module04_P1_Exceptions.pdb
+C:\Users\memes\OneDrive\Documents\GitHub\my-new-repo\Module04_P1_Exceptions\obj\Debug\net9.0\Module04_P1_Exceptions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\memes\OneDrive\Documents\GitHub\my-new-repo\Module04_P1_Exceptions\obj\Debug\net9.0\Module04_P1_Exceptions.AssemblyInfoInputs.cache
+C:\Users\memes\OneDrive\Documents\GitHub\my-new-repo\Module04_P1_Exceptions\obj\Debug\net9.0\Module04_P1_Exceptions.AssemblyInfo.cs
+C:\Users\memes\OneDrive\Documents\GitHub\my-new-repo\Module04_P1_Exceptions\obj\Debug\net9.0\Module04_P1_Exceptions.csproj.CoreCompileInputs.cache
+C:\Users\memes\OneDrive\Documents\GitHub\my-new-repo\Module04_P1_Exceptions\obj\Debug\net9.0\Module04_P1_Exceptions.sourcelink.json
+C:\Users\memes\OneDrive\Documents\GitHub\my-new-repo\Module04_P1_Exceptions\obj\Debug\net9.0\Module04_P1_Exceptions.dll
+C:\Users\memes\OneDrive\Documents\GitHub\my-new-repo\Module04_P1_Exceptions\obj\Debug\net9.0\refint\Module04_P1_Exceptions.dll
+C:\Users\memes\OneDrive\Documents\GitHub\my-new-repo\Module04_P1_Exceptions\obj\Debug\net9.0\Module04_P1_Exceptions.pdb
+C:\Users\memes\OneDrive\Documents\GitHub\my-new-repo\Module04_P1_Exceptions\obj\Debug\net9.0\Module04_P1_Exceptions.genruntimeconfig.cache
+C:\Users\memes\OneDrive\Documents\GitHub\my-new-repo\Module04_P1_Exceptions\obj\Debug\net9.0\ref\Module04_P1_Exceptions.dll
